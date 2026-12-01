@@ -1,0 +1,6 @@
+{
+  "name": "Fourier Workbench",
+  "description": "Interactive browser-based Fast Fourier Transform laboratory for 2D image, 1D audio, and video frame frequency analysis and IFFT reconstruction.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
